@@ -20,14 +20,14 @@
 <meta name="twitter:description" content="Pusat data Blue Archive bahasa Indonesia: kalkulator taktis, jadwal raid Global & JP, profil murid, dan jadwal event terkini.">
 <meta name="twitter:image" content="https://nixko11.github.io/schale-database/og-image.png">
 <link rel="stylesheet" href="style.css">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://schaledb.com" crossorigin><link rel="preconnect" href="https://ba.joexyz.online" crossorigin><link rel="dns-prefetch" href="https://ba.cdn.nimblebun.works"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://schaledb.com" crossorigin><link rel="preconnect" href="https://ba.joexyz.online" crossorigin><link rel="dns-prefetch" href="https://ba.cdn.nimblebun.works"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2220%22%20fill%3D%22%230EA5E9%22/%3E%3Cellipse%20cx%3D%2232%22%20cy%3D%2212%22%20rx%3D%2213%22%20ry%3D%224.2%22%20fill%3D%22none%22%20stroke%3D%22%23BAE6FD%22%20stroke-width%3D%222.6%22/%3E%3Cpath%20d%3D%22M43%2024c-3.4-3.6-9.6-4.6-14-2.6-5%202.3-5.6%208-1.2%2011%204.2%202.9%2011.4%203.2%2013.6%208.2%201.9%204.6-1.4%209.2-7%2010.3-4.4.9-9.2-.3-12.7-3.4%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225.4%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
 </head>
 <body>
 <header>
   <div class="bar">
     <div class="brand" id="brandHome" title="Ke Beranda">
-      <div class="logo"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><ellipse class="halo2" cx="32" cy="12" rx="13" ry="4.2" stroke="url(#lg)" stroke-width="2.6"/><path d="M43 24c-3.4-3.6-9.6-4.6-14-2.6-5 2.3-5.6 8-1.2 11 4.2 2.9 11.4 3.2 13.6 8.2 1.9 4.6-1.4 9.2-7 10.3-4.4.9-9.2-.3-12.7-3.4" stroke="#fff" stroke-width="5.4"/><circle cx="46" cy="49" r="2.2" fill="#7DD3FC" stroke="none"/></svg></div>
+      <div class="logo"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><ellipse class="halo2" cx="32" cy="12" rx="13" ry="4.2" stroke="url(#lg)" stroke-width="2.6"/><path d="M43 24c-3.4-3.6-9.6-4.6-14-2.6-5 2.3-5.6 8-1.2 11 4.2 2.9 11.4 3.2 13.6 8.2 1.9 4.6-1.4 9.2-7 10.3-4.4.9-9.2-.3-12.7-3.4" stroke="#fff" stroke-width="5.4"/><circle cx="46" cy="49" r="2.2" fill="#BAE6FD" stroke="none"/></svg></div>
       <div class="btxt">
         <div class="brow"><span class="name">SCHALE DATABASE</span><span id="status" class="badge">MENGHUBUNGKAN…</span></div>
         <p class="sub">Student Tactical Database · data &amp; gambar dari SchaleDB</p>
@@ -118,7 +118,7 @@
     </section>
 
     <section class="card">
-      <div class="kick sec" style="margin:0"><span>MomoTalk</span><span class="acts"><button class="btn" id="mReset" style="padding:3px 10px;font-size:11px">Reset</button><span class="sub">● Online</span></span></div>
+      <div class="kick sec" style="margin:0"><span>MomoTalk</span><span class="acts"><button class="btn" id="mReset" style="padding:4px 12px;font-size:11.5px">Reset</button><span class="sub">● Online</span></span></div>
       <div id="chat" class="chat"></div>
       <div id="ch" class="ch"></div>
       <form class="mform" id="mform"><input id="minp" placeholder="Kirim pesan ke murid ini…" autocomplete="off"><button class="btn p" type="submit">Kirim</button></form>
@@ -182,7 +182,7 @@
 <div id="toasts"></div>
 <button id="topBtn" title="Kembali ke atas" aria-label="Kembali ke atas"><svg class="i" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button>
 
-<!-- Schale Control Center & Floating Expressive Pill Dock -->
+<!-- Schale Control Center & Dock -->
 <div id="csScrim"></div>
 <aside id="csPanel" aria-label="Schale Control Center">
   <div class="cc-head">
@@ -207,6 +207,7 @@
       <button class="sw" data-c="#D99A1B" style="--sc:#D99A1B" title="Amber Piercing"></button>
       <button class="sw" data-c="#8B5CF6" style="--sc:#8B5CF6" title="Violet Sonic"></button>
       <button class="sw" data-c="#10B981" style="--sc:#10B981" title="Emerald Schale"></button>
+      <button class="sw" data-c="#FF4F9A" style="--sc:conic-gradient(#FF4F9A,#FFC93C,#38BDF8,#4ADE80,#FF4F9A);font-size:12px" title="Ultah">🎂</button>
     </div>
   </div>
   <div class="cc-foot">
@@ -229,8 +230,9 @@
 
 <footer>Data &amp; gambar: <a href="https://schaledb.com" target="_blank" rel="noopener">SchaleDB</a> · Aset Blue Archive milik Nexon Games / Yostar. Proyek penggemar, tidak resmi.</footer>
 
-<div id="intro"><div class="logo"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><ellipse class="halo2" cx="32" cy="12" rx="13" ry="4.2" stroke="url(#lg3)" stroke-width="2.6"/><path d="M43 24c-3.4-3.6-9.6-4.6-14-2.6-5 2.3-5.6 8-1.2 11 4.2 2.9 11.4 3.2 13.6 8.2 1.9 4.6-1.4 9.2-7 10.3-4.4.9-9.2-.3-12.7-3.4" stroke="#fff" stroke-width="5.4"/><circle cx="46" cy="49" r="2.2" fill="#7DD3FC" stroke="none"/></svg></div><b>SCHALE DATABASE</b><i></i></div>
+<div id="intro"><div class="logo"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAE6FD"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><ellipse class="halo2" cx="32" cy="12" rx="13" ry="4.2" stroke="url(#lg3)" stroke-width="2.6"/><path d="M43 24c-3.4-3.6-9.6-4.6-14-2.6-5 2.3-5.6 8-1.2 11 4.2 2.9 11.4 3.2 13.6 8.2 1.9 4.6-1.4 9.2-7 10.3-4.4.9-9.2-.3-12.7-3.4" stroke="#fff" stroke-width="5.4"/><circle cx="46" cy="49" r="2.2" fill="#BAE6FD" stroke="none"/></svg></div><b>SCHALE DATABASE</b><i></i></div>
 
 <script src="app.js"></script>
+<script src="fx.js"></script>
 </body>
 </html>

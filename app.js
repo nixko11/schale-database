@@ -246,7 +246,7 @@ function renderStats(){
   // Multiplier Star Grade (HP/ATK/Healing saja; DEF tidak terpengaruh). Indeks 0 = ★1 ... 4 = ★5.
   // Bintang yang dipakai = StarGrade bawaan murid (tanpa Unlock Mystic / ★ tambahan).
   const sg=Math.min(5,Math.max(1,+cur.StarGrade||1));
-  const SM={hp:[1,1.05,1.12,1.21,1.35],atk:[1,1.1,1.22,1.36,1.53],heal:[1,1.05,1.12,1.21,1.35]};
+  const SM={hp:[1,1.05,1.12,1.21,1.35],atk:[1,1.1,1.22,1.36,1.53],heal:[1,1.075,1.175,1.3,1.45]};/* heal ★3=1.175 terverifikasi (4027->4732); ★2/★4/★5 belum diverifikasi */
   // Interpolasi linear Lv1 -> Lv100 (SchaleDB menyimpan nilai Lv1 & Lv100), dikali multiplier, lalu dibulatkan SEKALI.
   // toFixed(4) meredam galat floating point (mis. 12345.499999999 -> 12345.5).
   const calc=(v1,v100,m=1)=>{if(v1==null)return 0;const b=v100??v1;return Math.round(+((v1+(b-v1)*((stLv-1)/99))*m).toFixed(4))};
